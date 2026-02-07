@@ -1,0 +1,1 @@
+## How to fix "Warning: The built-in Java folder was not found. We will use the version of Java installed on your computer"
